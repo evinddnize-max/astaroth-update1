@@ -1,8 +1,7 @@
 {
-  "version": "1.0",
-  "versionCode": 1,
-  "title": "Update Astaroth v1.1 Tersedia!",
-  "changelog": "• Tema astronomi kaca glosi baru\n• Folder Weton, Catatan & Glosarium\n• Perbaikan tampilan & performa",
-  "downloadUrl": "https://link-download-apk-kamu.com/astaroth-v1.1.apk",
-  "forceUpdate": false
+  "version": "1.0.1",
+  "force_update": false,
+  "notes": "Pembaruan ASTAROTH PROJECT v1.0.1, peningkatan performa & perbaikan bug.",
+  "download_url": "https://github.com/evinddnize-max/astaroth-update1/releases/latest/download/ASTAROT.PROJECT.apk"
 }
+
