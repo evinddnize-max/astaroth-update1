@@ -1,8 +1,7 @@
 {
-  "version": "1.2",
+  "versi": "1.2",
   "force_update": false,
-  "notes": "Pembaruan ASTAROTH PROJECT v1.2, peningkatan performa & perbaikan bug.",
-  "download_url":https://github.com/evinddnize-max/astaroth-update1/releases/download/1.2/ASTAROTHPROJECT_1.0.2.apk
-
+  "catatan": "Pembaruan ASTAROTH PROJECT v1.2, update Qosam Harian Arab & fitur Waktu Sholat/Imsakiyah setempat.",
+  "url_unduhan": "https://github.com/evinddnize-max/astaroth-update1/releases/download/1.2/ASTAROTHPROJECT_1.0.2.apk"
 }
 
