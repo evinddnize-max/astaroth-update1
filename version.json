@@ -1,7 +1,6 @@
 {
-  "versi": "1.2",
-  "force_update": false,
-  "catatan": "Pembaruan ASTAROTH PROJECT v1.2, update Qosam Harian Arab & fitur Waktu Sholat/Imsakiyah setempat.",
-  "url_unduhan": "https://github.com/evinddnize-max/astaroth-update1/releases/download/1.2/ASTAROTHPROJECT_1.0.2.apk"
+  "version": "1.2.1",
+  "url": "https://github.com/evinddnize-max/astaroth-update1/releases/download/1.2.1/ASTAROTHPROJECT.1.2.1.apk",
+  "changelog": "Penambahan fitur Hisab Kehilangan (Al-Mafqud) dengan Asisten AI & perbaikan kunci scroll modal."
 }
 
